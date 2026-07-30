@@ -1,0 +1,8 @@
+<div class="wrap">
+  <span>&copy; <span id="year"></span> JP Maestas</span>
+  <span>Built with HTML/CSS/JS</span>
+</div>
+<script>
+  var y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+</script>
